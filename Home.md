@@ -1,1 +1,3 @@
-Welcome to the lifeeasy wiki!
+Welcome to the NAYO wiki!
+
+we will make website
